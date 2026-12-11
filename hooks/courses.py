@@ -83,7 +83,7 @@ def facts_box(meta: dict) -> str:
     links = [f"[Official catalogue entry]({meta['catalogue']})"]
     if meta.get("course_site"):
         links.append(f"[Course website]({meta['course_site']})")
-    lines += ["", "    " + " · ".join(links) + f" · facts synced {meta.get('last_verified', 'unknown')}", ""]
+    lines += ["", "    " + " · ".join(links) + f" · catalogue facts last changed {meta.get('last_verified', 'unknown')}", ""]
     return "\n".join(lines)
 
 
